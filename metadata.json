@@ -1,0 +1,5 @@
+{
+  "name": "DACANSWER Database Manager",
+  "description": "A retro-themed database management system for DACANSWER files with CRUD operations and a dedicated query interface.",
+  "requestFramePermissions": []
+}
